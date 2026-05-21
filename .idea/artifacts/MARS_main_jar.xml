@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact name="MARS-main:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/MARS_main_jar</output-path>
+    <root id="root">
+      <element id="archive" name="BiggerTablesBetterMars 1.1.jar">
+        <element id="module-output" name="MARS-main" />
+      </element>
+    </root>
+  </artifact>
+</component>
